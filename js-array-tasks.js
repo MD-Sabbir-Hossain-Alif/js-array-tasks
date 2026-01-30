@@ -47,6 +47,6 @@ const arr2 = ["also", "Profational", "Developer"];
 
 const combine = arr1.concat(arr2);
 
-console.log(arr1);
-console.log(arr2);
-console.log(combine);
+console.log(arr1); // Output: ["I", "am", "React", "Developer"]
+console.log(arr2); // Output: ["also", "Profational", "Developer"]
+console.log(combine); // Output: ["I", "am", "React", "Developer", "also", "Profational", "Developer"]
